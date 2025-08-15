@@ -1,0 +1,11 @@
+spring:
+  application:
+      name: EurekaDiscoveryService
+
+server:
+  port: 8761
+
+eureka:
+  client:
+    register-with-eureka: false # the server doesn't register itself
+    fetch-registry: false
