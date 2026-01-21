@@ -9,3 +9,5 @@ eureka:
   client:
     register-with-eureka: false # the server doesn't register itself
     fetch-registry: false
+
+
