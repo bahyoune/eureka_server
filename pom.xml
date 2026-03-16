@@ -10,9 +10,9 @@
     </parent>
     <groupId>com.microtest</groupId>
     <artifactId>EurekaServiceDiscovery</artifactId>
-    <version>0.0.1-SNAPSHOT</version>
+    <version>3.0.1-SNAPSHOT</version>
     <name>EurekaServiceDiscovery</name>
-    <description>Service discovery for my microservice Architecture</description>
+    <description>Service discovery for the microservice Architecture</description>
     <url/>
     <licenses>
         <license/>
@@ -48,11 +48,7 @@
 
         <!--        Observability-->
         <!-- Logging correlation -->
-        <dependency>
-            <groupId>net.logstash.logback</groupId>
-            <artifactId>logstash-logback-encoder</artifactId>
-            <version>7.4</version>
-        </dependency>
+
 
 
 

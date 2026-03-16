@@ -6,7 +6,7 @@ WORKDIR /app
 
 # Copy jar + agent
 # Agent is use for Observability
-COPY target/EurekaServiceDiscovery-0.0.1-SNAPSHOT.jar app.jar
+COPY target/EurekaServiceDiscovery-3.0.1-SNAPSHOT.jar app.jar
 COPY opentelemetry-javaagent.jar /app/opentelemetry-javaagent.jar
 
 # Expose port
